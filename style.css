@@ -1,0 +1,120 @@
+.one {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.dem {
+    display: block;
+    width: 60%;
+    max-width: 500px;
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    
+    
+    
+}
+.dem {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.wat {
+    display: flex;
+    justify-content: center;
+}
+
+.two {
+    display: block;
+    width: 90%;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(239, 242, 242);
+    font-size: 14px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    
+}
+
+.SH {
+
+    margin-top: 20px;
+    margin-right: 8px;
+    padding: 8px 16px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    background-color: rgb(240, 242, 244);
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn {
+    
+    margin-top: 20px;
+    padding: 8px 16px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    background-color: rgb(240, 242, 244);
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode input {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode button {
+    background-color: #333;
+    color: white;
+}
+#darkToggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 1px 6px rgb(44, 43, 43);
+     opacity: 0.7;
+    transition: opacity 0.2s ease;
+}
+#darkToggle:hover {
+    opacity: 1;
+}
+
